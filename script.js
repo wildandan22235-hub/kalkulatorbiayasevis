@@ -1,5 +1,5 @@
 // 1. GANTI URL INI DENGAN URL APPS SCRIPT ANDA
-const API_URL = "https://script.google.com/macros/s/AKfycbweH_nP9RjKxHPP2nOSOyl73EwPPU0-rXKVbFtf3B7vc499WTUH6iEuPzLSiAFfJ1J6oQ/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbwwvCE0TBNjrVHgj-rynEUyTIWZSh0GYm34tGYH6fOpgi2aci4JoTTXl9yeCv48LMyf/exec";
 const WA_NUMBER = "6282314822991"; // Nomor WA bengkel (awali dengan 62)
 
 let serviceData = [];
